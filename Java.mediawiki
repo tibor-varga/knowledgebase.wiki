@@ -1,0 +1,36 @@
+== Tutorials == 
+
+===Java Collections=== 
+http://tutorials.jenkov.com/java-collections/set.html 
+
+===How to hashCode() and equals() overwrite === 
+http://www.ibm.com/developerworks/library/j-jtp05273/
+
+http://www.javaworld.com/article/2076332/java-se/how-to-avoid-traps-and-correctly-override-methods-from-java-lang-object.html
+
+===What's new in Java 7===
+http://java67.blogspot.de/2012/09/what-is-new-in-java-7-top-5-jdk-7.html
+
+===Exception handling ===
+http://javarevisited.blogspot.de/2013/03/0-exception-handling-best-practices-in-Java-Programming.html
+
+http://ted-gao.blogspot.de/2013/03/best-practices-in-java-exception.html
+
+=== Persistance and serialization ===
+http://openbook.galileocomputing.de/javainsel9/javainsel_17_010.htm#mjfbe8cb1105d7dfaf6adbc23f31c81b93
+
+== What learned ==
+===New useful features in Java 7===
+
+- allow using String in Switch case [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L71 Example]
+
+- Multiple Exception in one catch block [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/service/GameServicesWeb.java#L51 Example]
+
+- automatic resource management (ARM) [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L66 Example]
+
+- Fork join framework allows you to write code which can take advantage of multiple cores present in modern servers
+
+=== Exceptions===
+1) Use Checked Exception for Recoverable error and Unchecked Exception for programming error. 
+
+2) Always remember to pass original Exception, into constructor of new Exception, if you are wrapping one exception into another.
