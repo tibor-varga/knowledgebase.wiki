@@ -51,7 +51,7 @@ A file in the working tree of a Git repository can have different states.
 |-
 | ''' git commit --ammend''' ||  replace the last commit with commit message || git commit --ammend -m "more changed"
 |-
-| ''' git add remote ''' ||  connecting local repo with a remote  || git remote add github https://github.com/buxi/java-kungfu.git || '''github''' is the label of the remote repo
+| ''' git remote add ''' ||  connecting local repo with a remote  || git remote add github https://github.com/tibor-varga/cantstop.git || '''github''' is the label of the remote repo
 |-
 | ''' git remote show''' ||  information about remote repo || git remote show github 
 |-
