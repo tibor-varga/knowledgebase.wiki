@@ -1,3 +1,32 @@
-==Welcome to the knowledgebase wiki!==
+Welcome to the knowledgebase wiki!
 
 This project aims to collect and organized IT related knowledge.
+
+== Development ==
+[[Infrastrukture]]
+
+[[Development Environment]]
+
+[[Maintenance]]
+
+== Learning ==
+===[[Java]]===
+
+===[[Git]]===
+
+===[[Spring]]===
+
+===[[JSP]]===
+
+===[[Agile]]===
+
+===[[Design patterns]]===
+
+===[[Logging]]===
+
+===[[AJAX]]===
+
+== Cloud environment ==
+
+[[Cloud Environment]]
+
