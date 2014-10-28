@@ -1,0 +1,8 @@
+==Tutorials==
+http://www.raistudies.com/spring/spring-mvc/ajax-spring-mvc-3-annonations-jquery/
+
+http://java.dzone.com/articles/spring-mvc-ajax-and-json-part
+
+http://stackoverflow.com/questions/5404839/how-can-i-refresh-a-page-with-jquery
+
+http://techoctave.com/c7/posts/60-simple-long-polling-example-with-javascript-and-jquery
