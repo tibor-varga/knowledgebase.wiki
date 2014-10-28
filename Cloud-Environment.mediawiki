@@ -1,0 +1,36 @@
+'''Cloud Environment'''
+
+In Red Hut's Cloud System can be deployed the game.
+
+== Installation of Cloud Service ==
+https://www.openshift.com/blogs/free-apache-tomcat-hosting-in-the-cloud-for-java-applications-its-called-openshift 
+
+'''Step 1''': Create an OpenShift account 
+  xxxx@yyyyy.com
+
+'''Step 2''': Install the RHC client tools
+  sudo gem install rhc
+  rhc setup
+
+'''Step 3''': Create an OpenShift application
+  rhc create-app cantstop jbossews-2.0
+  rhc show-app cantstop
+
+== Local Settings ==
+In the following directory is stored all Cloud related stuff and data can be uploaded via git to the Cloud.
+  ~/development/cantstop_cloud_git/
+
+== Deploying to Cloud ==
+http://openshift.github.io/documentation/oo_cartridge_guide.html#tomcat
+
+Copy war file into local cloud directory:
+  cp CantStop.war ~/development/cantstop_cloud_git/webapps
+
+Store and upload the modification to the Cloud:
+  git add *
+  git commit -m " "
+  git push
+
+== Access the game's Welcome page ==
+
+http://cantstop-refs.rhcloud.com/CantStop/
