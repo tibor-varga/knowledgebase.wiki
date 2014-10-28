@@ -1,0 +1,17 @@
+'''Development Environment'''
+
+{| class="wikitable"
+|'''OS''' || Ubuntu 14.04 
+|- 
+|'''IDE''' || Eclipse Java EE IDE for Web Developers. Version: Luna Release (4.4.0)
+|- 
+|'''SCM''' || Git 1.9.1
+|-  
+|'''Application Server''' || Tomcat 7
+|- 
+|'''Back-end''' || Java 1.7, Spring 4.0.6, Log4J
+|- 
+|'''Front-end''' || Spring MVC, JSP, HTML
+|- 
+|'''Agile''' || Mockito 1.9.5, JUnit 4, Spring Test
+|}
