@@ -1,7 +1,9 @@
 ===Setting up Log4J for Spring===
-Jars:
+Jars ([https://github.com/tibor-varga/cantstop/tree/master/CantStop/WebContent/WEB-INF/lib Example]): 
   /CantStop/WebContent/WEB-INF/lib/jcl-over-slf4j-1.7.4.jar
   /CantStop/WebContent/WEB-INF/lib/log4j-1.2.17.jar
+
+Properties file ([https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/classes/log4j.properties Example]):
   /CantStop/WebContent/WEB-INF/classes/log4j.properties (!!! in classes directory !!!)
 	
 log4j.properties
