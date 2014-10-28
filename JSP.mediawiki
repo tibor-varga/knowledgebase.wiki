@@ -1,0 +1,6 @@
+==Tutorials==
+
+http://stackoverflow.com/questions/1296235/jsp-tricks-to-make-templating-easier
+
+
+==What learned==
