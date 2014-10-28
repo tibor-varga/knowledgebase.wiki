@@ -1,0 +1,12 @@
+==LAMP stack==
+https://help.ubuntu.com/community/ApacheMySQLPHP
+
+===Apache===
+Main location: <code>/var/www/html</code>
+
+====Commands====
+  sudo /etc/init.d/apache2 restart |start|stop
+
+====Config files====
+  /etc/apache2/apache2.conf  main config file
+  /etc/apache2/sites-enabled/000-default.conf   virtual host config
