@@ -1,0 +1,8 @@
+==Tutorials==
+===GOF patterns===
+
+===J2EE Patterns===
+
+[http://www.oracle.com/technetwork/articles/javaee/transferobject-139757.html| Transfer Object]
+
+==What learned==
