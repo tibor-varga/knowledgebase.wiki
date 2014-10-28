@@ -22,11 +22,11 @@ http://openbook.galileocomputing.de/javainsel9/javainsel_17_010.htm#mjfbe8cb1105
 == What learned ==
 ===New useful features in Java 7===
 
-- allow using String in Switch case [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L71 Example]
+- allow using String in Switch case [https://github.com/tibor-varga/cantstop/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L71 Example]
 
-- Multiple Exception in one catch block [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/service/GameServicesWeb.java#L51 Example]
+- Multiple Exception in one catch block [https://github.com/tibor-varga/cantstop/blob/master/CantStop/src/de/buxi/cantstop/service/GameServicesWeb.java#L51 Example]
 
-- automatic resource management (ARM) [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L66 Example]
+- automatic resource management (ARM) [https://github.com/tibor-varga/cantstop/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L66 Example]
 
 - Fork join framework allows you to write code which can take advantage of multiple cores present in modern servers
 
