@@ -1,0 +1,61 @@
+== Tutorials ==
+http://www.vogella.com/tutorials/Git/article.html
+
+https://try.github.io/levels/1/challenges/1
+
+http://git-scm.com/docs
+
+http://www.vogella.com/tutorials/EclipseGit/article.html
+
+== Have Learned == 
+Git is a distributed version control system.
+
+There is some differences between SVN and Git:
+
+- Git stores locally a full repository
+
+- In Git we can amend our last commit message
+
+- Git has two level of commit (commit: locally, push:remote)
+
+=== Key concepts ===
+'''Working tree''' : The current collection of files on which currently worked.
+
+'''Staging area (index)''' : Changes in the working tree can be added to it.
+
+'''File states''':
+A file in the working tree of a Git repository can have different states. 
+  '''untracked''': the file is not tracked by the Git repository, this means it was neither staged, i.e. added to the staging area nor committed
+  '''tracked''': committed and not staged
+  '''staged''': staged to be included in the next commit
+  '''dirty''' / modified: the file has changed but the change is not staged
+
+=== Commands ===
+
+{|  class="wikitable"
+! Command 
+! Meaning 
+! Example 
+|-
+| ''' git status''' || shows the working tree status ||
+|-
+| ''' git add''' || add changes to the staging area || git add .
+|-
+| ''' git commit''' || add changes to the staging area || git commit -m "Initial commit"
+|-
+| ''' git log''' || The Git operations performedon on local repository|| git log
+|-
+| ''' git rm''' ||  delete the file from your working tree and record the deletion of the file in the staging area|| git rm file.txt
+|-
+| ''' git reset''' ||  remove a file from the staging area, which you added with git add || git reset file.txt
+|-
+| ''' git commit --ammend''' ||  replace the last commit with commit message || git commit --ammend -m "more changed"
+|-
+| ''' git add remote ''' ||  connecting local repo with a remote  || git remote add github https://github.com/buxi/java-kungfu.git || '''github''' is the label of the remote repo
+|-
+| ''' git remote show''' ||  information about remote repo || git remote show github 
+|-
+| ''' git pull ''' ||  fetching and initially synchronizing remote and locale info || git pull github 
+|-
+| ''' git push ''' ||  pushing local changes to remote repo || git push github 
+|}
