@@ -1,0 +1,7 @@
+==Tutorials==
+Mockito
+http://www.vogella.com/tutorials/Mockito/article.html#mockito_configuremockobjects 
+
+http://simpleprogrammer.com/2010/12/12/back-to-basics-why-unit-testing-is-hard/
+
+==What learned==
