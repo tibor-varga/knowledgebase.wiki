@@ -7,7 +7,7 @@ In the UI, the Model View Controller design pattern is responsible to separate t
 We need to setup a standard JEE directory structure. [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent Example]
 
 ====Creating web.xml====
-[https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/web.xml web.xml]
+[https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/web.xml web.xml]
 Configuring DispatchServlet
   <servlet-class>
     org.springframework.web.servlet.DispatcherServlet
@@ -30,14 +30,14 @@ Configuring DispatchServlet
 
 ====Activating MVC annotation scanning====
 
-[https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L14 Example ] in xxx-servlet.xml:
+[https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L14 Example ] in xxx-servlet.xml:
   <context:component-scan base-package="de.buxi.cantstop.web" />
   <bean class="org.springframework.web.servlet.mvc.annotation.AnnotationMethodHandlerAdapter" />
   <bean class="org.springframework.web.servlet.mvc.annotation.DefaultAnnotationHandlerMapping"/>
 
 ====Creating MVC Controllers====
 
-[https://github.com/buxi/java-kungfu/tree/master/CantStop/src/de/buxi/cantstop/web  Examples]
+[https://github.com/tibor-varga/cantstop/tree/master/CantStop/src/de/buxi/cantstop/web  Examples]
 
 Annotation for Controller class
   @Controller
@@ -57,7 +57,7 @@ Return view (JSP page)
   return "gameover";
 
 ====Creating JSP Views====
-[https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L37 Example] in xxx-servlet.xml:
+[https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L37 Example] in xxx-servlet.xml:
   <!-- mapping jsp pages to /WEB-INF/jsp/ and enabling jsp view resolver  -->
   <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
     <property name="prefix" value="/WEB-INF/jsp/" />
@@ -65,7 +65,7 @@ Return view (JSP page)
   </bean>
 
 ====Handling User Locales====
-Setup [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L17 Example] in xxx-servlet.xml:
+Setup [https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L17 Example] in xxx-servlet.xml:
   <!-- automatic locale change on incoming language parameter -->
   <bean id="localeResolver" class="org.springframework.web.servlet.i18n.SessionLocaleResolver">
     <property name="defaultLocale" value="de" />
@@ -82,32 +82,32 @@ Setup [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-I
     </property>
   </bean>
 
-[https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/jsp/langSelection.jsp#L1 JSP Example] 
+[https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/jsp/langSelection.jsp#L1 JSP Example] 
 http://localhost:9080/CantStop/?language=en 
 ====Internationalization====
-#Registering in xxx-servlet.xml or creating [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/messageContext.xml messageContext.xml]
-#Creating message files in [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent/WEB-INF/classes classes] directory
-#Usage in JSP file ([https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/jsp/play.jsp#L10 Example]):
+#Registering in xxx-servlet.xml or creating [https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/messageContext.xml messageContext.xml]
+#Creating message files in [https://github.com/tibor-varga/cantstop/tree/master/CantStop/WebContent/WEB-INF/classes classes] directory
+#Usage in JSP file ([https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/jsp/play.jsp#L10 Example]):
   <%@ taglib prefix="s" uri="http://www.springframework.org/tags" %>
   <s:message code="PLAYROOM" text="Playroom" />
 #Usage in Java file [https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/ui/console/CantStopMainConsolApp.java#L52 Example]
   context.getMessage(key, parameters, locale);
 
 ====Logging====
-Place [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/classes/log4j.properties log4j.properties] under [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent/WEB-INF/classes classes] directory
+Place [https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/classes/log4j.properties log4j.properties] under [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent/WEB-INF/classes classes] directory
 
-Place the following jars into [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent/WEB-INF/lib lib] directory:
+Place the following jars into [https://github.com/tibor-varga/cantstop/tree/master/CantStop/WebContent/WEB-INF/lib lib] directory:
   jcl-over-slf4j-1.7.4.jar 
   log4j-1.2.17.jar
   slf4j-api-1.7.7.jar
   slf4j-log4j12-1.7.7.jar
 
-Usage in Java ([https://github.com/buxi/java-kungfu/blob/master/CantStop/src/de/buxi/cantstop/web/PlayController.java#L21 Example]):
+Usage in Java ([https://github.com/tibor-varga/cantstop/blob/master/CantStop/src/de/buxi/cantstop/web/PlayController.java#L21 Example]):
   private Log log = LogFactory.getLog(PlayController.class);
   ...
   log.info("do.viewgame");
 
 ====Resource directory====
-# Under [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent WebContent] create a directory, named: [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent resources]
+# Under [https://github.com/tibor-varga/cantstop/tree/master/CantStop/WebContent WebContent] create a directory, named: [https://github.com/buxi/java-kungfu/tree/master/CantStop/WebContent resources]
 # in [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/cantstop-servlet.xml#L12 cantstop-servlet.xml] add the line: <code>  <mvc:resources mapping="resources/**" location="resources/" /> </code>
-# usage example in [https://github.com/buxi/java-kungfu/blob/master/CantStop/WebContent/WEB-INF/jsp/welcome.jsp#L11 welcome.jsp]: <code> <img alt="" src="resources/images/cantstop.jpg"></code>
+# usage example in [https://github.com/tibor-varga/cantstop/blob/master/CantStop/WebContent/WEB-INF/jsp/welcome.jsp#L11 welcome.jsp]: <code> <img alt="" src="resources/images/cantstop.jpg"></code>
