@@ -1,6 +1,10 @@
 == Tutorials ==
 
 == Articles == 
+
+===J2EE Application servers===
 [http://www.mulesoft.com/tcat/tomcat-websphere Tomcat vs. WebSphere]
 
 [https://www.futurehosting.com/blog/jboss-vs-tomcat-choosing-a-java-application-server/ Tomcat vs. JBoss] 
+
+[http://www.computerwoche.de/a/tomcat-vs-geronimo-vs-jboss-vs-glassfish,1873146 Tomcat vs. Geronimo vs. JBoss vs. GlassFish]
