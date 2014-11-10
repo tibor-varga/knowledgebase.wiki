@@ -1,3 +1,5 @@
 ==Tutorials==
 
 http://books.sonatype.com/mvnex-book/reference/public-book.html 
+
+http://www.mkyong.com/tutorials/maven-tutorials/
