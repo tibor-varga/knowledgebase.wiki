@@ -10,6 +10,7 @@ This project aims to collect and organized IT related knowledge.
 [[Maintenance]]
 
 == Learning ==
+http://www.torsten-horn.de/techdocs/ 
 ===[[Java]]===
 
 ===[[Git]]===
