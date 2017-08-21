@@ -1,5 +1,8 @@
 == Tutorials == 
 
+===What's new in Java 8===
+https://github.com/tibor-varga/knowledgebase/wiki/What's-new-in-Java-8%3F
+
 ===Java Collections=== 
 http://tutorials.jenkov.com/java-collections/set.html 
 
