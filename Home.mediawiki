@@ -11,7 +11,12 @@ This project aims to collect and organized IT related knowledge.
 
 == Learning ==
 http://www.torsten-horn.de/techdocs/ 
+
 https://jaxenter.de/rest-der-bessere-web-service-8988
+
+http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/
+
+
 ===[[Java]]===
 
 ===[[Git]]===
